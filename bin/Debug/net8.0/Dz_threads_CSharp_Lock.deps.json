@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Dz_threads_CSharp_Lock/1.0.0": {
+        "runtime": {
+          "Dz_threads_CSharp_Lock.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Dz_threads_CSharp_Lock/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
